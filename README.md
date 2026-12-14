@@ -1,6 +1,6 @@
 <div align="center">
 
-https://github.com/user-attachments/assets/8dff58cd-80bd-4012-8bbb-8d241c627058
+https://github.com/user-attachments/assets/165857dd-8683-40c5-838d-d7bb74649650
 
 **Your games, laid out like a console. One exe, one folder, nothing to install.**
 
@@ -21,7 +21,7 @@ A small portable launcher for Windows that gathers games from Steam, Epic, Xbox,
 [![Download](https://img.shields.io/badge/Download-SimpleLauncher.exe-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lethalchronus/SimpleLauncher/releases)
 [![Join our Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ufbWKYmd5P)
 
-<img width="1500" height="7720" alt="main-showcase" src="https://github.com/user-attachments/assets/cd3a748a-9285-4fbb-8ed4-db8c0885c99c" />
+<img width="1500" height="7720" alt="main-showcase-v2" src="https://github.com/user-attachments/assets/a4fab86f-775f-46fe-a619-4500bf809be6" />
 
 </div>
 
