@@ -1,5 +1,7 @@
 <div align="center">
 
+https://github.com/user-attachments/assets/1fb9629b-ec8f-4573-95c9-55269a504bd2
+
 **Your games, laid out like a console. One exe, one folder, nothing to install.**
 
 A small portable launcher for Windows that gathers games from Steam, Epic, Xbox, GOG, Ubisoft and EA into one capsule-art library. It has a Home screen with your pinned games in four layouts (one of them shows each game over its hero picture), automatic SteamGridDB artwork, full gamepad control, an on-screen keyboard, the ability to pause a game, jump back to the launcher and pick it up again, and optional per-game Lossless Scaling profiles for people who own it.
