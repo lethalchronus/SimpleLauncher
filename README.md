@@ -1,6 +1,6 @@
 <div align="center">
-
-https://github.com/user-attachments/assets/2751222b-7500-4705-8561-11eeb49de079
+  
+<img width="1500" height="6831" alt="image" src="https://github.com/user-attachments/assets/0ce8ca85-2290-4511-991d-26a611b9dbe4" />
 
 **Your games, laid out like a console. One exe, one folder, nothing to install.**
 
