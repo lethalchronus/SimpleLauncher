@@ -1,7 +1,5 @@
 <div align="center">
 
-https://github.com/user-attachments/assets/8dff58cd-80bd-4012-8bbb-8d241c627058
-
 **Your games, laid out like a console. One exe, one folder, nothing to install.**
 
 A small portable launcher for Windows that gathers games from Steam, Epic, Xbox, GOG, Ubisoft and EA into one capsule-art library. It has a Home screen with your pinned games in four layouts (one of them shows each game over its hero picture), automatic SteamGridDB artwork, full gamepad control, an on-screen keyboard, the ability to pause a game, jump back to the launcher and pick it up again, and optional per-game Lossless Scaling profiles for people who own it.
@@ -21,7 +19,7 @@ A small portable launcher for Windows that gathers games from Steam, Epic, Xbox,
 [![Download](https://img.shields.io/badge/Download-SimpleLauncher.exe-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lethalchronus/SimpleLauncher/releases)
 [![Join our Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ufbWKYmd5P)
 
-<img width="1500" height="7720" alt="main-showcase" src="https://github.com/user-attachments/assets/cd3a748a-9285-4fbb-8ed4-db8c0885c99c" />
+<img width="1500" height="6831" alt="image" src="https://github.com/user-attachments/assets/0ce8ca85-2290-4511-991d-26a611b9dbe4" />
 
 </div>
 
