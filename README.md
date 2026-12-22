@@ -35,7 +35,7 @@ A small portable launcher for Windows that gathers games from Steam, Epic, Xbox,
 
 I wanted my PC games to feel like a console library, with controller support, without installing another big launcher or having one more thing running in the background. SimpleLauncher is a single `SimpleLauncher.exe`. Everything it saves (settings, library, artwork, shortcuts, log) stays in the folder next to it, so you can move the folder anywhere, or delete it when you are done. The only exceptions are options you turn on yourself (Start with Windows, Xbox Mode, Lossless Scaling, Windows scaling), listed under [Files outside the folder](#files-outside-the-folder).
 
-It was **built with AI assistance**. I guided the design, tested it every day and decided what stays. If you find anything sloppy, unsafe or wrong, please open an [issue](https://github.com/lethalchronus/SimpleLauncher/issues) or tell me on [Discord](https://discord.gg/ufbWKYmd5P).
+It was **built with AI assistance**. I guided the design, tested it every day and decided what stays. If you find anything sloppy, unsafe or wrong, please open an [issue](https://github.com/lethalchronus/SimpleLauncher/issues) or tell me on [Discord](https://discord.gg/DgfnGBkjCu).
 
 ## Highlights
 
@@ -389,7 +389,7 @@ SimpleLauncher connects to the internet only to look up artwork on `www.steamgri
 
 Questions, bug reports or ideas? Join the Discord:
 
-[![Discord](https://img.shields.io/badge/Discord-Join%20the%20server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ufbWKYmd5P)
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DgfnGBkjCu)
 
 You can also open an [issue](https://github.com/lethalchronus/SimpleLauncher/issues). If you attach `log.txt`, check it first, since it can contain file paths.
 
